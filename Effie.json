@@ -702,10 +702,11 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true   }, 
 
-{   "device_id": "3e72f0a5944688e9",
-    "key": "3e72f0a5944688e9",
+{   "device_id": "dd72b3acf38c51f6",
+    "key": "dd72b3acf38c51f6",
     "expirydate": "31-12-2027",
-    "Allowoffline": true   }, 
+    "Allowoffline": true    },
+    
 
 {   "device_id": "e52206e9e385a9c1",
     "key": "e52206e9e385a9c1",
