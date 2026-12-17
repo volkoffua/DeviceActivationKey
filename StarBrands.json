@@ -76,7 +76,11 @@
     "Allowoffline": true   }, 
 
 
-
+{   "device_id": "7c6a09b5af5264eb",
+    "key": "7c6a09b5af5264eb",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true    },
+    
 {   "device_id": "7f8937e22dcd1020",
     "key": "7f8937e22dcd1020",
     "expirydate": "31-12-2027",
