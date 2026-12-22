@@ -181,11 +181,6 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true   }, 
 
-{   "device_id": "44224b8bbcbda100",
-    "key": "44224b8bbcbda100",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true   }, 
-
 {   "device_id": "",
     "key": "2fa32a78246345b4",
     "expirydate": "31-12-2027",
